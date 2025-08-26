@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **swift**
 
-- 🤝 I’m looking for help with **👯 I’m looking to collaborate on Full Stack Development and Firmware Engineering**
+- 🤝 *I’m looking to collaborate on Full Stack Development and Firmware Engineering**
 
 - 📫 How to reach me **jaimecortezalmeida42@gmail.com**
 
